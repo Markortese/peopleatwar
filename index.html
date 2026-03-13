@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARK — PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CORNER BRACKETS -->
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <!-- TOP HUD -->
+  <header class="hud-bar">
+    <div class="hud-left">
+      <span class="hud-dot"></span>
+      <span class="hud-label">UNIT · 001</span>
+    </div>
+    <div class="hud-right">
+      <div class="at-war-badge">
+        <span class="war-dot"></span>
+        AT WAR
+      </div>
+    </div>
+  </header>
+
+  <!-- SNIPER RETICLE — large background element -->
+  <div class="reticle-bg" aria-hidden="true">
+    <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="250" cy="250" r="240" stroke="#4a5520" stroke-width="1" stroke-dasharray="10 6"/>
+      <circle cx="250" cy="250" r="180" stroke="#4a5520" stroke-width="1.5"/>
+      <circle cx="250" cy="250" r="100" stroke="#4a5520" stroke-width="1.2"/>
+      <circle cx="250" cy="250" r="40"  stroke="#4a5520" stroke-width="1"/>
+      <circle cx="250" cy="250" r="6"   fill="#4a5520"/>
+      <!-- crosshairs -->
+      <line x1="250" y1="8"   x2="250" y2="210" stroke="#4a5520" stroke-width="2"/>
+      <line x1="250" y1="290" x2="250" y2="492" stroke="#4a5520" stroke-width="2"/>
+      <line x1="8"   y1="250" x2="210" y2="250" stroke="#4a5520" stroke-width="2"/>
+      <line x1="290" y1="250" x2="492" y2="250" stroke="#4a5520" stroke-width="2"/>
+      <!-- ticks on inner -->
+      <line x1="250" y1="218" x2="250" y2="235" stroke="#4a5520" stroke-width="1.2"/>
+      <line x1="250" y1="265" x2="250" y2="282" stroke="#4a5520" stroke-width="1.2"/>
+      <line x1="218" y1="250" x2="235" y2="250" stroke="#4a5520" stroke-width="1.2"/>
+      <line x1="265" y1="250" x2="282" y2="250" stroke="#4a5520" stroke-width="1.2"/>
+      <!-- mid ticks -->
+      <line x1="250" y1="68"  x2="250" y2="80"  stroke="#4a5520" stroke-width="1"/>
+      <line x1="250" y1="420" x2="250" y2="432" stroke="#4a5520" stroke-width="1"/>
+      <line x1="68"  y1="250" x2="80"  y2="250" stroke="#4a5520" stroke-width="1"/>
+      <line x1="420" y1="250" x2="432" y2="250" stroke="#4a5520" stroke-width="1"/>
+      <!-- diagonals -->
+      <line x1="122" y1="122" x2="134" y2="134" stroke="#4a5520" stroke-width="0.8"/>
+      <line x1="378" y1="122" x2="366" y2="134" stroke="#4a5520" stroke-width="0.8"/>
+      <line x1="122" y1="378" x2="134" y2="366" stroke="#4a5520" stroke-width="0.8"/>
+      <line x1="378" y1="378" x2="366" y2="366" stroke="#4a5520" stroke-width="0.8"/>
+      <!-- mil-dot markings -->
+      <circle cx="250" cy="150" r="4" fill="#4a5520"/>
+      <circle cx="250" cy="350" r="4" fill="#4a5520"/>
+      <circle cx="150" cy="250" r="4" fill="#4a5520"/>
+      <circle cx="350" cy="250" r="4" fill="#4a5520"/>
+    </svg>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main">
+    <section class="profile-card">
+
+      <!-- Helmet image -->
+      <div class="helmet-wrap">
+        
+      </div>
+
+      <!-- Profile Ring -->
+      <div class="profile-ring">
+        <div class="ring-outer">
+          <div class="profile-pic">
+            <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="soldier-svg">
+              <circle cx="80" cy="80" r="80" fill="#0d0d00"/>
+              <!-- body gear -->
+              <rect x="30" y="98" width="100" height="70" rx="5" fill="#2e3300"/>
+              <rect x="38" y="102" width="84" height="60" rx="4" fill="#242800"/>
+              <!-- plate carrier plates -->
+              <rect x="44" y="106" width="32" height="22" rx="2" fill="#1a1c00"/>
+              <rect x="84" y="106" width="32" height="22" rx="2" fill="#1a1c00"/>
+              <rect x="44" y="132" width="72" height="16" rx="2" fill="#1a1c00"/>
+              <!-- ammo pouches -->
+              <rect x="46" y="108" width="9" height="16" rx="1" fill="#2e3300"/>
+              <rect x="58" y="108" width="9" height="16" rx="1" fill="#2e3300"/>
+              <rect x="86" y="108" width="9" height="16" rx="1" fill="#2e3300"/>
+              <rect x="98" y="108" width="9" height="16" rx="1" fill="#2e3300"/>
+              <!-- shoulder pads -->
+              <ellipse cx="36" cy="104" rx="12" ry="8" fill="#2e3300"/>
+              <ellipse cx="124" cy="104" rx="12" ry="8" fill="#2e3300"/>
+              <!-- neck -->
+              <rect x="68" y="86" width="24" height="16" rx="3" fill="#5a3e2a"/>
+              <!-- head/face -->
+              <ellipse cx="80" cy="72" rx="28" ry="24" fill="#6b4c35"/>
+              <ellipse cx="80" cy="77" rx="20" ry="17" fill="#5a3e2a"/>
+              <!-- balaclava / face mask -->
+              <ellipse cx="80" cy="80" rx="18" ry="14" fill="#1a1c00"/>
+              <!-- eyes -->
+              <ellipse cx="73" cy="74" rx="5" ry="4" fill="#2e3300"/>
+              <ellipse cx="87" cy="74" rx="5" ry="4" fill="#2e3300"/>
+              <ellipse cx="73" cy="74" rx="3" ry="2.5" fill="#0a0a00"/>
+              <ellipse cx="87" cy="74" rx="3" ry="2.5" fill="#0a0a00"/>
+              <!-- eye shine -->
+              <circle cx="74.5" cy="73" r="1" fill="#556125"/>
+              <circle cx="88.5" cy="73" r="1" fill="#556125"/>
+              <!-- helmet -->
+              <ellipse cx="80" cy="56" rx="33" ry="22" fill="#3d4800"/>
+              <ellipse cx="80" cy="52" rx="31" ry="18" fill="#4a5800"/>
+              <!-- helmet top band -->
+              <path d="M47 63 Q80 78 113 63" stroke="#2e3500" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M47 63 Q80 74 113 63" stroke="#3d4800" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <!-- chin strap -->
+              <path d="M50 68 Q52 88 68 88" stroke="#3d2200" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M110 68 Q108 88 92 88" stroke="#3d2200" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <!-- rifle -->
+              <rect x="112" y="108" width="52" height="6" rx="2" fill="#1a1a00" transform="rotate(-8 112 108)"/>
+              <rect x="28" y="114" width="16" height="5" rx="2" fill="#1a1a00"/>
+            </svg>
+          </div>
+        </div>
+        <svg class="ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="96" stroke="#556125" stroke-width="1.5" stroke-dasharray="7 4" fill="none"/>
+          <circle cx="100" cy="100" r="88" stroke="#3a4218" stroke-width="0.8" fill="none"/>
+        </svg>
+      </div>
+
+      <!-- Name Badge -->
+      <div class="name-block">
+        <h1 class="name">
+    
+    
+              <circle cx="10" cy="10" r="9" fill="#556125"/>
+              <path d="M5.5 10.2L8.5 13.2L14.5 7" stroke="#c8d870" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </h1>
+        <p class="tagline"> PEOPLE AT WAR WILL SMILE AGAIN</p>
+        <div class="status-line">
+          <span class="blink-dot"></span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="section-divider">
+      <span class="divider-line"></span>
+      <span class="divider-label">COMMS</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- SOCIAL LINKS -->
+    <nav class="social-links" aria-label="Social media links">
+
+      <a href="https://www.instagram.com/marknotzuckabeg/" class="social-btn" aria-label="Instagram" data-label="INSTA">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+
+      <a href="https://x.com/OrteseMark" class="social-btn" aria-label="Twitter / X" data-label="X">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 4L10.5 12.5L4 20H6.5L11.6 14.1L16 20H20L13.2 11.1L19.5 4H17L12.1 9.6L8 4H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </a>
+
+      <a href="https://github.com/Markortese" class="social-btn" aria-label="GitHub" data-label="CODE">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+      </a>
+
+      <a href="https://t.me/Aquatrust" class="social-btn" aria-label="Telegram" data-label="TG">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </a>
+
+
+    </nav>
+  </main>
+
+  <!-- FOOTER HUD -->
+  <footer class="hud-footer">
+    <span>LAT 34.05° N</span>
+    <span>◈</span>
+    <span>LONG 118.24° W</span>
+  </footer>
+
+</body>
+</html>
